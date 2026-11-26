@@ -1,5 +1,3 @@
-## Hi there 👋
-
 ### Karim Soliman
 
 Systematic trader and builder. I research, build and run systematic strategies in digital assets, after a decade on bank desks in FX and money markets and in group market risk.
