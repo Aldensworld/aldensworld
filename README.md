@@ -9,5 +9,4 @@ Open-source tools from the publication live at deskandcodelabs.
 Founder of Benchmark Trading Labs, my private research lab.
 Python, SQL, market microstructure, risk. Building with AI every day.
 
-LinkedIn · Substack<!--
-**Aldensworld/aldensworld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+LinkedIn · Substack
