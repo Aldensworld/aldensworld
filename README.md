@@ -11,7 +11,8 @@ Systematic trader and builder. I research, build and run systematic strategies i
 
 #### Latest essays
 <!-- BLOG-POST-LIST:START -->
-- [The Queue Ate My Backtest](https://desklabs.substack.com)
+- [The Queue Ate My Backtest](https://desklabs.substack.com/p/the-queue-ate-my-backtest) — 2026-11-27
+- [Welcome to Desk & Code Labs](https://desklabs.substack.com/p/welcome-to-desk-and-code-labs) — 2026-11-24
 <!-- BLOG-POST-LIST:END -->
 
 Connect on [LinkedIn](https://www.linkedin.com/in/kaysoliman).
