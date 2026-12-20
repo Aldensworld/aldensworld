@@ -17,3 +17,6 @@ jobs:
         with:
           feed_list: "https://desklabs.substack.com/feed"
           max_post_count: 5
+          user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+          retry_count: 3
+          retry_wait_time: 5
