@@ -16,34 +16,33 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Update README with latest essays
+      - name: Update README from site's essays.json
         run: |
           python - <<'PY'
-          import re, urllib.request
-          import xml.etree.ElementTree as ET
-          from email.utils import parsedate_to_datetime
+          import json, re, urllib.request
 
-          FEED = "https://desklabs.substack.com/feed"
+          SOURCE = "https://raw.githubusercontent.com/aldensworld/aldensworld.github.io/main/essays.json"
           README = "README.md"
           LIMIT = 5
           START = "<!-- BLOG-POST-LIST:START -->"
           END = "<!-- BLOG-POST-LIST:END -->"
 
-          req = urllib.request.Request(FEED, headers={"User-Agent": "aldensworld-site"})
+          req = urllib.request.Request(SOURCE, headers={"User-Agent": "aldensworld-profile"})
           with urllib.request.urlopen(req, timeout=30) as r:
-              root = ET.fromstring(r.read())
+              essays = json.load(r)
 
           lines = []
-          for it in list(root.iter("item"))[:LIMIT]:
-              title = (it.findtext("title") or "").strip()
-              url = (it.findtext("link") or "").strip()
-              pub = it.findtext("pubDate")
-              date = parsedate_to_datetime(pub).date().isoformat() if pub else ""
+          for e in essays[:LIMIT]:
+              title = (e.get("title") or "").strip()
+              url = (e.get("url") or "").strip()
+              date = (e.get("date") or "").strip()
+              if not title or not url:
+                  continue
               suffix = f" — {date}" if date else ""
               lines.append(f"- [{title}]({url}){suffix}")
 
           if not lines:
-              print("feed empty, README left unchanged")
+              print("no essays found, README left unchanged")
               raise SystemExit(0)
 
           block = START + "\n" + "\n".join(lines) + "\n" + END
