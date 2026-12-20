@@ -1,11 +1,17 @@
-### Karim Soliman
+### Kay Soliman
 
 Systematic trader and builder. I research, build and run systematic strategies in digital assets, after a decade on bank desks in FX and money markets and in group market risk.
 
-- Writing at **[Desk & Code Labs](https://desklabs.substack.com)**: quant strategies, financial engineering and the AI systems that run them.
-- Open-source tools from the publication live at **[deskandcodelabs](https://github.com/deskandcodelabs)**.
-- Founder of Benchmark Trading Labs, my private research lab.
+- Everything in one place: **[aldensworld.github.io](https://aldensworld.github.io)**
+- Research lab: **Benchmark Trading Labs** ([github.com/benchmarktradinglabs](https://github.com/benchmarktradinglabs))
+- Writing at **[Desk & Code Labs](https://desklabs.substack.com)**: quant strategies, financial engineering and the AI systems that run them
+- Open tools from the publication at **[deskandcodelabs](https://github.com/deskandcodelabs)**
+- Teaching at **[The Desk](https://thedesk.pro/)**
 - Python, SQL, market microstructure, risk. Building with AI every day.
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/kaysoliman) or read the latest essays on [Substack](https://desklabs.substack.com).
+#### Latest essays
+<!-- BLOG-POST-LIST:START -->
+- [The Queue Ate My Backtest](https://desklabs.substack.com)
+<!-- BLOG-POST-LIST:END -->
 
+Connect on [LinkedIn](https://www.linkedin.com/in/kaysoliman).
